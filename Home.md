@@ -1,3 +1,5 @@
 * [Uvodni sastanak](https://github.com/MarijaEric/Informacioni-sistemi-/wiki/Uvodni-sastanak)
 
-* [Zadatak 1](https://github.com/MarijaEric/Informacioni-sistemi-/wiki/Zadatak-1)
+* [Zadatak 2](https://github.com/MarijaEric/Informacioni-sistemi-/wiki/Zadatak-2)
+
+* [Zadatak 3](https://github.com/MarijaEric/Informacioni-sistemi-/wiki/Zadatak-3)
