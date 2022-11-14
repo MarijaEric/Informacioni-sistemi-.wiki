@@ -31,7 +31,12 @@ Održana dva sastanka na kome su učestvovali svi članovi u okviru kojih je izv
 3. Miloš Kutlešić (1046/2022):
 
    _U okviru tekuceg zadatka odrađeno:_
-
+     * Opisan sistem kroz slučajeve upotrebe i podeljeno medjusobno
+     * Opisan konkretan slučaj upotrebe sa pratećim dijagramom za Naplatu 
 
 
    _Plan za izradu zadatka 3:_
+     * Dodavanje novih slučajeva i podslučajeva upotrebe
+     * Detaljno opisivanje preostalih slučajeva upotrebe kao i svih dodatnih na polju Naplate
+
+
