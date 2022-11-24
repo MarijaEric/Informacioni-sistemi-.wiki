@@ -13,11 +13,15 @@ Individualni izveštaji:
 
    _U okviru tekuceg zadatka odrađeno:_
 
-* Zavrsen opis slučajeva upotrebe iz oblasti Administrativnih slučajeva, kao i za prijavu kvara vozila.   
+* Zavrsen opis slučajeva upotrebe iz oblasti Administrativnih poslova i Održavanja vozila.
+* Objedinjeni slučajevi upotrebe celog sistema u jedan UML dijagram. 
+* Dodati BPMN dijagrami iz oblasti Administrativnih poslova i Održavanja vozila.   
    _Plan za izradu zadatka 4:_
 
 
-* Detaljniji opis slucajeva upotrebe kroz entitete i model baze
+* Detaljniji opis slučajeva upotrebe kroz entitete i model baze.
+* Prepoznavanje entiteta i odnosa neophodnih za opisivanje slučajeva upotrebe vezanih za administrativne poslove i održavanje vozila.
+* Predstavljanje entiteta i relacija ER dijagramima.
 
    
 
