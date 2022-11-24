@@ -1,1 +1,37 @@
-Izveštaj za zadatak 3
+Izveštaj tokom izrade drugog zadataka:
+
+Održana jedan sastanak na kome su učestvovali svi članovi u okviru kojeg je izvršena podela posla.
+Sa obzirom da je analiza sistem završena, zajednički zadaci za sledeći zadatak:
+* Detaljan pregled rada, i uočavanje svih grešaka na dijagramima i u tekstu.
+* Uniformisanje zapisa slučajeva upotrebe.
+
+Za modelovanje baze podataka je odlučeno da se koristi ER dijagram. Zakazan sastanak za zajedničko objedinjavanje nezavnisno napravljenih konceptualnih shema.
+
+1. Milica Gajić (1023/2022): 
+
+   _U okviru tekuceg zadatka odrađeno:_
+   
+   _Plan za izradu zadatka 3:_
+
+   
+
+2. Marija Erić (1033/2021): 
+
+   _U okviru tekuceg zadatka odrađeno:_
+      * Obrađen slučaj upotrebe "Obrada zahteva za transport", "Otkazivanje zahteva", "Izmena zahteva".
+      * Dodati potrebni UML i BPMN dijagrami.
+
+
+   _Plan za izradu zadatka 3:_
+      * Prepoznavanje entiteta i odnosa neophodnih za opisivanje slučajeva upotrebe vezanih za obradu zahteva.
+
+
+3. Miloš Kutlešić (1046/2022):
+
+   _U okviru tekuceg zadatka odrađeno:_
+     
+
+
+   _Plan za izradu zadatka 3:_
+    
+
