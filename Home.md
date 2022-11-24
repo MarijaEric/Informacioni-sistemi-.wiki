@@ -3,3 +3,6 @@
 * [Zadatak 2](https://github.com/MarijaEric/Informacioni-sistemi-/wiki/Zadatak-2)
 
 * [Zadatak 3](https://github.com/MarijaEric/Informacioni-sistemi-/wiki/Zadatak-3)
+
+* [Zadatak 4](https://github.com/MarijaEric/Informacioni-sistemi-/wiki/Zadatak-4)
+
