@@ -31,9 +31,10 @@ Individualni izveštaji:
 3. Miloš Kutlešić (1046/2022):
 
    _U okviru tekuceg zadatka odrađeno:_
- *Odradjeni uml i bpmn dijagrami za slucaj dostavljanjePorudzbine
- *deo za zavrsnuFazuPorudzbine
+
+* Odradjeni uml i bpmn dijagrami za slucaj dostavljanjePorudzbine
+* deo za zavrsnuFazuPorudzbine
      
    _Plan za izradu zadatka 4:_
-    *detaljniji opis slucajeva upotrebe kroz entitete i model baze
+* Detaljniji opis slucajeva upotrebe kroz entitete i model baze
 
