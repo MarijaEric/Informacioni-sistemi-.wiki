@@ -12,8 +12,12 @@ Individualni izveštaji:
 1. Milica Gajić (1023/2022): 
 
    _U okviru tekuceg zadatka odrađeno:_
-   
+
+* Zavrsen opis slučajeva upotrebe iz oblasti Administrativnih slučajeva, kao i za prijavu kvara vozila.   
    _Plan za izradu zadatka 4:_
+
+
+* Detaljniji opis slucajeva upotrebe kroz entitete i model baze
 
    
 
