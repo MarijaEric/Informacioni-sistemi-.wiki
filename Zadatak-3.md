@@ -1,17 +1,19 @@
 Izveštaj tokom izrade drugog zadataka:
 
 Održana jedan sastanak na kome su učestvovali svi članovi u okviru kojeg je izvršena podela posla.
-Sa obzirom da je analiza sistem završena, zajednički zadaci za sledeći zadatak:
+Sa obzirom da je analiza sistem završena, zajednički zadaci za zadatak 4:
 * Detaljan pregled rada, i uočavanje svih grešaka na dijagramima i u tekstu.
 * Uniformisanje zapisa slučajeva upotrebe.
 
 Za modelovanje baze podataka je odlučeno da se koristi ER dijagram. Zakazan sastanak za zajedničko objedinjavanje nezavnisno napravljenih konceptualnih shema.
 
+Individualni izveštaji: 
+
 1. Milica Gajić (1023/2022): 
 
    _U okviru tekuceg zadatka odrađeno:_
    
-   _Plan za izradu zadatka 3:_
+   _Plan za izradu zadatka 4:_
 
    
 
@@ -22,7 +24,7 @@ Za modelovanje baze podataka je odlučeno da se koristi ER dijagram. Zakazan sas
       * Dodati potrebni UML i BPMN dijagrami.
 
 
-   _Plan za izradu zadatka 3:_
+   _Plan za izradu zadatka 4:_
       * Prepoznavanje entiteta i odnosa neophodnih za opisivanje slučajeva upotrebe vezanih za obradu zahteva.
 
 
@@ -32,6 +34,6 @@ Za modelovanje baze podataka je odlučeno da se koristi ER dijagram. Zakazan sas
      
 
 
-   _Plan za izradu zadatka 3:_
+   _Plan za izradu zadatka 4:_
     
 
