@@ -16,6 +16,8 @@ Individualni izveštaji:
 * Zavrsen opis slučajeva upotrebe iz oblasti Administrativnih poslova i Održavanja vozila.
 * Objedinjeni slučajevi upotrebe celog sistema u jedan UML dijagram. 
 * Dodati BPMN dijagrami iz oblasti Administrativnih poslova i Održavanja vozila.   
+  
+
    _Plan za izradu zadatka 4:_
 
 
