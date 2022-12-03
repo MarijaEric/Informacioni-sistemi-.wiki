@@ -33,6 +33,11 @@ Individualni izveštaji:
 3. Miloš Kutlešić (1046/2022):
 
    _U okviru tekuceg zadatka odrađeno:_
+    *Prepoznati su svi entiteti koji pripadaju sistemu odredjeni su medjusobni odnosi, u situaciji transporta i naplate
+    *Diskutovano o nastavaku, planiranju arhitekture
+    *Nacrtani Dijagrami klasa koji su bili potrebni
+    *Prepravljene greske iz prethodnih zadataka primecene u toku ovog, dodatno razmatranje svega odradjenog
+
 
    _Plan za izradu zadatka 5:_
-
+    * Timski ispitati i istraziti moguce arhitekture sistema i priloziti ih za sledeci zadatak
