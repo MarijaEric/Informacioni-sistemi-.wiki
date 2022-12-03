@@ -10,11 +10,16 @@ Individualni izveštaji:
 
 1. Milica Gajić (1023/2022): 
 
-   _U okviru tekuceg zadatka odrađeno:_
+    _U okviru tekuceg zadatka odrađeno:_
+      
+      * Prepoznavanje entiteta i odnosa neophodnih za opisivanje slučajeva upotrebe Administrativni poslovi i Održavanje vozila.
+      * Dodati ER dijagrami koji opisuju entitete i odnose u okviru slučajeva upotrebe Administrativni poslovi i Održavanje vozila.
+      * Dodat tekstualni opis baze za slučajeve upotrebe Administrativni poslovi i Održavanje vozila.
 
   
 
    _Plan za izradu zadatka 5:_
+       * Rad na predlogu arhitekture sistema i crtanje pratećih dijagrama.
 
    
 
