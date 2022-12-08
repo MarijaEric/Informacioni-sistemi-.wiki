@@ -8,4 +8,4 @@
 
 * [Zadatak 5](https://github.com/MarijaEric/Informacioni-sistemi-/wiki/Zadatak-5)
 
-
+* [Zadatak 6](https://github.com/MarijaEric/Informacioni-sistemi-/wiki/Zadatak-6)
