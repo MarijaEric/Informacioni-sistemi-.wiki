@@ -11,12 +11,13 @@ Individualni izveštaji:
 1. Milica Gajić (1023/2022): 
 
     _U okviru tekuceg zadatka odrađeno:_
-
+*Uočavanje komponenti arhitekture sistema.
+*Opis klijentske strane sistema.
 
   
 
    _Plan za izradu zadatka 6:_
-
+*Izrada prototipova forme za unos klijenata i prijavu kvara.
    
 
 2. Marija Erić (1033/2021): 
