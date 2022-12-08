@@ -1,0 +1,1 @@
+Izvestaj za zadatak 6
