@@ -30,7 +30,9 @@ Individualni izveštaji:
 3. Miloš Kutlešić (1046/2022):
 
    _U okviru tekuceg zadatka odrađeno:_
-
+    * Uocavanje komponenti arhitekture sistema 
+    * Opis serverske strane sistema
 
 
    _Plan za izradu zadatka 6:_
+* Izrada prototipa serverske strane sistema koriscenjem modernih tehnologija
