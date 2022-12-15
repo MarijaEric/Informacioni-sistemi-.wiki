@@ -34,8 +34,10 @@ Individualni izveštaji:
 3. Miloš Kutlešić (1046/2022):
 
    _U okviru tekuceg zadatka odrađeno:_
-    
+*Planiranje i izrada interfejsa za Vozace i za Admin stranu zaposlenih, transporta, 
+*Planiranje prototipskog pristupa   
 
 
    _Plan za izradu zadatka 7:_
+*Izrgadjivajne prototipa , backend deo
 
