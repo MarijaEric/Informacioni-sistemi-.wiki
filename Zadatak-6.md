@@ -10,7 +10,7 @@ Individualni izveštaji:
 1. Milica Gajić (1023/2022): 
 
     _U okviru tekuceg zadatka odrađeno:_
-* Izrada slika forme za unos, ažuriranje i brisanje klijenata i vozila i obradu prijavljenih kvarova.
+* Izrada predloga korisničkog interfejsa za unos, ažuriranje i brisanje klijenata i vozila i obradu prijavljenih kvarova.
 * Izrada predloga korisničkog interfejsa početne stranice.
 
   
