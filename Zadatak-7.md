@@ -1,0 +1,1 @@
+Izveštaj za 7. zadatak
