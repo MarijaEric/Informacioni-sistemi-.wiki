@@ -1,1 +1,35 @@
-Izvestaj za zadatak 6
+Izveštaj tokom izrade šestog zadataka:
+
+Održan jedan sastanak na kome su učestvovali svi članovi u okviru kojeg je određeno:
+* Izvršena podela posla za sedmi zadatak.
+* Diskusija o izaradi prototipa. Dogovoreno da se prototip implementira uz pomoć HTML-a, CSS-a. 
+
+
+Individualni izveštaji: 
+
+1. Milica Gajić (1023/2022): 
+
+    _U okviru tekuceg zadatka odrađeno:_
+* Izrada slika forme za unos, ažuriranje i brisanje klijenata i vozila.
+
+  
+
+   _Plan za izradu zadatka 7:_
+* Izrada prototipova forme za unos, ažuriranje i brisanje klijenata i vozila i prijavu kvara.
+   
+
+2. Marija Erić (1033/2021): 
+
+   _U okviru tekuceg zadatka odrađeno:_
+
+
+   _Plan za izradu zadatka 7:_
+
+3. Miloš Kutlešić (1046/2022):
+
+   _U okviru tekuceg zadatka odrađeno:_
+    
+
+
+   _Plan za izradu zadatka 7:_
+
