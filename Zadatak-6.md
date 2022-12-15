@@ -11,6 +11,7 @@ Individualni izveštaji:
 
     _U okviru tekuceg zadatka odrađeno:_
 * Izrada slika forme za unos, ažuriranje i brisanje klijenata i vozila i obradu prijavljenih kvarova.
+* Izrada predloga korisničkog interfejsa početne stranice.
 
   
 
