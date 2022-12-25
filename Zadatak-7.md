@@ -14,8 +14,9 @@ Izveštaj tokom izrade sedmog zadataka:
 * Izrada funkcionalnog prototipa za obradu narudžbine i slanje zahteva za transport.
 
 
+
 3. Miloš Kutlešić (1046/2022):
 
    _U okviru tekuceg zadatka odrađeno:_
-* Izrgadjivajne prototipa , backend deo
+* Izrgadjivajne prototipa (backend deo i administrativni deo).
 
