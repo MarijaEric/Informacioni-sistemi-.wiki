@@ -18,5 +18,5 @@ Izveštaj tokom izrade sedmog zadataka:
 3. Miloš Kutlešić (1046/2022):
 
    _U okviru tekuceg zadatka odrađeno:_
-* Izrgadjivajne prototipa (backend deo i administrativni deo).
+* Izgradjivanje funkcionalnog prototipa klijent dela i administrativni , sa pratecom bazom podataka.
 
